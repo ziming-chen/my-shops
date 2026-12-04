@@ -97,6 +97,8 @@ section{padding:var(--pad) 0;position:relative}
 .products-featured .product:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(26px,5vw,70px);align-items:center;padding:clamp(18px,3vw,34px);background:var(--secondary);color:var(--on-secondary);border-color:transparent}
 .products-featured .product:first-child .pic{aspect-ratio:5/4}.products-featured .product:first-child h3{font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.02}
 .products-featured .product:first-child p{color:inherit;opacity:.8;font-size:1.12rem}.products-featured .product:first-child .price{font-size:2rem}
+/* see more: the products after the 6th are hidden until the button is clicked */
+.products:not(.open) .product.more{display:none}.see-more{text-align:center}.see-more .btn{margin-top:46px}
 /* story */
 .caption{position:absolute;right:-18px;bottom:34px;padding:12px 20px;background:var(--accent);color:var(--on-accent);border-radius:calc(var(--radius) * .7);font:700 1rem var(--fh);transform:rotate(-3deg)}
 .drop::first-letter{float:left;font:700 4.6rem/.8 var(--fh);color:var(--accent);padding:8px 12px 0 0}
@@ -138,15 +140,24 @@ details p{margin:14px 0 0}.facts{flex-wrap:wrap}}
 <header class="top"><div class="bar"><a class="logo" href="#">飞起</a><nav><a href="#products">Shop</a><a href="#story">Story</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero hero-split"><b class="glow g3"></b><b class="dots"></b><div class="wrap two"><div class="rv"><p class="eyebrow"><b>✦</b>飞起</p><h1>Playful cups for every day</h1><p class="lead">We pick cute and practical cups so every sip makes you smile.</p>
-      <a class="btn" href="#products">Shop now <i>→</i></a><ul class="facts"><li><b>3</b><span>products</span></li><li><b>¥120</b><span>starting price</span></li><li><b>5</b><span>questions answered</span></li></ul></div>
+      <a class="btn" href="#products">Shop now <i>→</i></a><ul class="facts"><li><b>12</b><span>products</span></li><li><b>¥120</b><span>starting price</span></li><li><b>5</b><span>questions answered</span></li></ul></div>
       <div class="stage rv"><b class="block"></b><div class="pic tall big"><span>飞</span><img data-src="https://images.unsplash.com/photo-1633738585096-b0e99a667e63?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="飞起"></div><a class="chip" href="#products"><div class="pic mini"><span>R</span><img data-src="https://images.unsplash.com/photo-1646434048431-e8659a6946ee?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Round Coffee Cup"></div><span><small>Best seller</small><b>Round Coffee Cup</b><em>¥120</em></span></a></div></div></section>
 <section class="values values-cards" id="values"><div class="wrap"><div class="cols"><div class="value rv"><span class="num">01</span><h3>Playful design</h3><p>Every cup is full of energy and makes your day a little more fun.</p></div><div class="value rv"><span class="num">02</span><h3>Friendly service</h3><p>We are always here to answer you, so shopping stays easy.</p></div><div class="value rv"><span class="num">03</span><h3>Great value</h3><p>High-quality cups at friendly prices, a truly good choice.</p></div></div></div></section>
 <section class="products products-grid" id="products"><div class="wrap">
-      <header class="head rv"><div><p class="eyebrow"><b>01</b>Shop</p><h2>Our collection</h2><p class="sub">Here you will find good things for every day.</p></div><span class="side">3 products</span></header>
+      <header class="head rv"><div><p class="eyebrow"><b>01</b>Shop</p><h2>Our collection</h2><p class="sub">Here you will find good things for every day.</p></div><span class="side">12 products</span></header>
       <div class="items"><article class="product rv"><div class="frame"><div class="pic square"><span>R</span><img data-src="https://images.unsplash.com/photo-1646434048431-e8659a6946ee?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Round Coffee Cup"></div><span class="idx">01</span></div>
       <div class="info"><h3>Round Coffee Cup</h3><p>Round design, comfortable grip, made for coffee and tea.</p><div class="buy"><span class="price">¥120</span><a href="#contact" aria-label="Ask about Round Coffee Cup">→</a></div></div></article><article class="product rv"><div class="frame"><div class="pic square"><span>S</span><img data-src="https://images.unsplash.com/photo-1625708458528-802ec79b1ed8?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Student Water Bottle"></div><span class="idx">02</span></div>
       <div class="info"><h3>Student Water Bottle</h3><p>Light and durable, made for students, drink anywhere, anytime.</p><div class="buy"><span class="price">¥180</span><a href="#contact" aria-label="Ask about Student Water Bottle">→</a></div></div></article><article class="product rv"><div class="frame"><div class="pic square"><span>D</span><img data-src="https://images.unsplash.com/photo-1775612069408-bd9b567fc095?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Desk Ceramic Cup"></div><span class="idx">03</span></div>
-      <div class="info"><h3>Desk Ceramic Cup</h3><p>Ceramic, a decoration and a cup, the highlight of your desk.</p><div class="buy"><span class="price">¥250</span><a href="#contact" aria-label="Ask about Desk Ceramic Cup">→</a></div></div></article></div></div></section>
+      <div class="info"><h3>Desk Ceramic Cup</h3><p>Ceramic, a decoration and a cup, the highlight of your desk.</p><div class="buy"><span class="price">¥250</span><a href="#contact" aria-label="Ask about Desk Ceramic Cup">→</a></div></div></article><article class="product rv"><div class="frame"><div class="pic square"><span>S</span><img data-src="https://images.unsplash.com/photo-1600676626845-bc2483a43b4f?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Sunny Morning Mug"></div><span class="idx">04</span></div>
+      <div class="info"><h3>Sunny Morning Mug</h3><p>A cheerful mug that makes your first sip feel like sunshine.</p><div class="buy"><span class="price">¥130</span><a href="#contact" aria-label="Ask about Sunny Morning Mug">→</a></div></div></article><article class="product rv"><div class="frame"><div class="pic square"><span>B</span><img data-src="https://images.unsplash.com/photo-1733046889345-25938f38c8e7?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bouncy Handle Cup"></div><span class="idx">05</span></div>
+      <div class="info"><h3>Bouncy Handle Cup</h3><p>A chunky handle that is easy to hold, even on busy mornings.</p><div class="buy"><span class="price">¥140</span><a href="#contact" aria-label="Ask about Bouncy Handle Cup">→</a></div></div></article><article class="product rv"><div class="frame"><div class="pic square"><span>L</span><img data-src="https://images.unsplash.com/photo-1598443053960-0e8608b282fd?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Little Cloud Bottle"></div><span class="idx">06</span></div>
+      <div class="info"><h3>Little Cloud Bottle</h3><p>Soft colours and a light body, perfect for class and commutes.</p><div class="buy"><span class="price">¥160</span><a href="#contact" aria-label="Ask about Little Cloud Bottle">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>H</span><img data-src="https://images.unsplash.com/photo-1641302063626-add5862ed2fc?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Happy Sprout Tumbler"></div><span class="idx">07</span></div>
+      <div class="info"><h3>Happy Sprout Tumbler</h3><p>A tumbler with a tiny sprout on top, fun on any desk.</p><div class="buy"><span class="price">¥170</span><a href="#contact" aria-label="Ask about Happy Sprout Tumbler">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>B</span><img data-src="https://images.unsplash.com/photo-1782571451620-3aefd5773c90?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bubble Tea Cup"></div><span class="idx">08</span></div>
+      <div class="info"><h3>Bubble Tea Cup</h3><p>Wide straw and a big smile, made for your bubble tea days.</p><div class="buy"><span class="price">¥190</span><a href="#contact" aria-label="Ask about Bubble Tea Cup">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>J</span><img data-src="https://images.unsplash.com/photo-1599030302844-568e71a28ce1?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Jumping Frog Bottle"></div><span class="idx">09</span></div>
+      <div class="info"><h3>Jumping Frog Bottle</h3><p>A playful bottle with a frog lid that hops into your bag.</p><div class="buy"><span class="price">¥200</span><a href="#contact" aria-label="Ask about Jumping Frog Bottle">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>C</span><img data-src="https://images.unsplash.com/photo-1606761200981-2c863ef22506?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cozy Cocoa Mug"></div><span class="idx">10</span></div>
+      <div class="info"><h3>Cozy Cocoa Mug</h3><p>A warm, rounded mug for cocoa, tea and slow evenings.</p><div class="buy"><span class="price">¥210</span><a href="#contact" aria-label="Ask about Cozy Cocoa Mug">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>R</span><img data-src="https://images.unsplash.com/photo-1631201553014-776760c89381?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Rainbow Sip Bottle"></div><span class="idx">11</span></div>
+      <div class="info"><h3>Rainbow Sip Bottle</h3><p>Bright colours that follow you from the gym to the office.</p><div class="buy"><span class="price">¥220</span><a href="#contact" aria-label="Ask about Rainbow Sip Bottle">→</a></div></div></article><article class="product rv more"><div class="frame"><div class="pic square"><span>L</span><img data-src="https://images.unsplash.com/photo-1610858562676-a65264bef29b?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Little Star Ceramic Cup"></div><span class="idx">12</span></div>
+      <div class="info"><h3>Little Star Ceramic Cup</h3><p>A starry ceramic cup that shines on your desk all day.</p><div class="buy"><span class="price">¥240</span><a href="#contact" aria-label="Ask about Little Star Ceramic Cup">→</a></div></div></article></div><p class="see-more"><button class="btn" type="button" onclick="this.closest('section').classList.add('open');this.parentNode.remove()">See more (6) <i>↓</i></button></p></div></section>
 <section class="story story-split" id="story"><div class="wrap two"><div class="stage rv"><b class="block alt"></b><div class="pic tall big"><span>O</span><img data-src="https://images.unsplash.com/photo-1597421979205-e64818c89e14?w=1080&amp;q=80&amp;auto=format&amp;fit=crop" alt="Our story"></div><span class="caption">飞起</span></div>
       <div><header class="head rv"><div><p class="eyebrow"><b>02</b>Our story</p><h2>Our story</h2></div></header><p class="lead drop rv">We want everyone to feel joy and warmth when drinking water. Our designs come from watching the lives of students and office workers, and every cup is carefully created to make the everyday more fun.</p><p class="sign rv">— 飞起</p></div></div></section>
 <section class="faq faq-accordion" id="faq"><div class="wrap aside"><div class="sticky"><header class="head rv"><div><p class="eyebrow"><b>03</b>FAQ</p><h2>Questions &amp; answers</h2></div></header><p class="sub rv">Something else? <a href="#contact">Write to us</a>.</p></div>
@@ -174,5 +185,48 @@ document.querySelectorAll('.rv').forEach((el) => io.observe(el));
   }
 })();
 </script>
-
+<div id="sc">
+<button id="sc-open" type="button" aria-label="Chat with 飞起"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.4 1.1 4.6 3 6.2L4 22l4.5-2.3c1.1.3 2.3.5 3.5.5 5.5 0 10-3.9 10-8.6S17.5 3 12 3z"/></svg></button>
+<div id="sc-box" hidden><div id="sc-head"><b>飞起</b><small>Ask about our products, delivery, returns...</small><button id="sc-x" type="button" aria-label="Close">×</button></div>
+<div id="sc-msgs"><p class="sc-bot">Hi! Ask me anything about 飞起.</p></div>
+<div id="sc-form"><input id="sc-in" type="text" placeholder="Type your question..." autocomplete="off"><button id="sc-send" type="button" aria-label="Send">→</button></div></div></div>
+<style>
+#sc{position:fixed;right:22px;bottom:22px;z-index:99;font:400 15px/1.5 var(--fb)}
+#sc #sc-open{width:62px;height:62px;border:0;border-radius:50%;background:var(--primary);color:var(--on-primary);cursor:pointer;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s}
+#sc #sc-open:hover{transform:scale(1.07)}
+#sc #sc-box{position:absolute;right:0;bottom:76px;width:min(360px,calc(100vw - 44px));height:480px;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+#sc #sc-box[hidden]{display:none}
+#sc #sc-head{position:relative;padding:16px 48px 14px 18px;background:var(--primary);color:var(--on-primary)}#sc #sc-head b{display:block;font:700 1.1rem var(--fh)}#sc #sc-head small{opacity:.85}
+#sc #sc-x{position:absolute;right:10px;top:10px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:inherit;font-size:1.4rem;cursor:pointer}
+#sc #sc-msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+#sc #sc-msgs p{max-width:85%;padding:10px 14px;border-radius:14px;margin:0;white-space:pre-wrap}
+#sc .sc-bot{align-self:flex-start;background:var(--secondary);color:var(--on-secondary)}#sc .sc-me{align-self:flex-end;background:var(--primary);color:var(--on-primary)}#sc .sc-wait{opacity:.6}
+#sc #sc-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#sc #sc-in{flex:1;font:400 15px var(--fb);padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);letter-spacing:0;text-transform:none}
+#sc #sc-send{width:42px;height:42px;border:0;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:1.2rem;cursor:pointer}
+</style>
+<script>
+(function () {
+  // The support chatbot bubble: it sends each question to the n8n "Support chat" and shows the answer.
+  var url = "http://localhost:5678/webhook/5f7a1e2c-7c1d-4e8a-9b57-0e1d2c3b4a59/chat";
+  var sessionId = 'visitor-' + Math.random().toString(36).slice(2);
+  var box = document.getElementById('sc-box'), msgs = document.getElementById('sc-msgs'), input = document.getElementById('sc-in');
+  function add(text, cls) { var p = document.createElement('p'); p.className = cls; p.textContent = text; msgs.appendChild(p); msgs.scrollTop = msgs.scrollHeight; return p; }
+  document.getElementById('sc-open').onclick = function () { box.hidden = !box.hidden; if (!box.hidden) input.focus(); };
+  document.getElementById('sc-x').onclick = function () { box.hidden = true; };
+  async function send() {
+    var q = input.value.trim(); if (!q) return;
+    add(q, 'sc-me'); input.value = '';
+    var wait = add('...', 'sc-bot sc-wait');
+    try {
+      var r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'sendMessage', sessionId: sessionId, chatInput: q }) });
+      var j = await r.json();
+      wait.textContent = String(j.output || j.text || 'Sorry, I have no answer.').split('**').join('');
+    } catch (e) { wait.textContent = 'The chatbot is not reachable. Is n8n running on this computer?'; }
+    wait.classList.remove('sc-wait'); msgs.scrollTop = msgs.scrollHeight;
+  }
+  document.getElementById('sc-send').onclick = send;
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') send(); });
+})();
+</script>
 </body></html>
